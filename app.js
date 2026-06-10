@@ -8,6 +8,6 @@ const app=express()
 
 mongoConnection()
 
-app.listen(PORT,()=>{
-    console.log(`Listening to the ${PORT}`)
+app.listen(process.env.PORT,()=>{
+    console.log(`Listening to the ${process.env.BASE_URL}:${PORT}`)
 })
